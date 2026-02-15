@@ -1,0 +1,16 @@
+Install Expo CLI: npm install -g expo-cli
+
+Install dependencies: npm install
+
+Start the app: npm start
+
+Scan QR code with Expo Go app on your phone
+
+if not run use this
+
+npx create-expo-app leorios-clinic --template blank
+
+cd leorios-clinic
+npx expo install react-native-vector-icons
+
+npx expo start
